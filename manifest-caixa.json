@@ -1,6 +1,6 @@
 {
   "id": "./caixa.html",
-  "name": "Pastelândia — Caixa",
+  "name": "RDESK Pedidos — Caixa",
   "short_name": "Caixa",
   "description": "Painel do caixa: fila de pedidos e gestão do cardápio.",
   "start_url": "./caixa.html",

@@ -16,10 +16,10 @@
  */
 const CONFIG = {
   /** Identificador interno da loja (usado para separar dados no localStorage). */
-  lojaId: 'pastelandia',
+  lojaId: 'rdesk',
 
   /** Nome exibido no topo do app e na comanda. */
-  nomeLoja: 'Pastelândia',
+  nomeLoja: 'RDESK Pedidos',
 
   /** Frase curta exibida abaixo do nome no app do cliente. */
   slogan: 'Peça pela fila e retire no balcão',
@@ -34,10 +34,10 @@ const CONFIG = {
   ntfyServidor: 'https://ntfy.sh',
 
   /** Tópico onde os clientes publicam os pedidos e o caixa escuta. */
-  topicoPedidos: 'pastelandia-pedidos-426bb334e3',
+  topicoPedidos: 'rdesk-pedidos-adc703f0c3',
 
   /** Tópico onde o caixa publica o cardápio e os clientes escutam. */
-  topicoCardapio: 'pastelandia-cardapio-426bb334e3',
+  topicoCardapio: 'rdesk-cardapio-adc703f0c3',
 
   // O PIN do gerente NÃO fica aqui: ele é criado no próprio tablet no
   // primeiro acesso e guardado apenas como hash (PBKDF2 + sal) no aparelho.

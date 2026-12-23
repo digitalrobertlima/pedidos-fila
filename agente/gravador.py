@@ -125,7 +125,7 @@ def instancia_unica():
     import ctypes
 
     k = ctypes.windll.kernel32
-    _mutex = k.CreateMutexW(None, False, "Global\\GravadorPDV_Pastelandia")
+    _mutex = k.CreateMutexW(None, False, "Global\\GravadorPDV_RDESK")
     return k.GetLastError() != 183  # 183 = já existe
 
 

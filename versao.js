@@ -5,4 +5,4 @@
  * App.assinaturaDeploy em comum.js). Este valor só nomeia o cache
  * offline do service worker — mudar aqui força um cache novo.
  */
-var VERSAO_APP = '2026.11.18-7';
+var VERSAO_APP = '2026.12.23-1';

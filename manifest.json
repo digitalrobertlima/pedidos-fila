@@ -1,6 +1,6 @@
 {
   "id": "./?app=cliente",
-  "name": "Pastelândia — Pedido na Fila",
+  "name": "RDESK Pedidos — Pedido na Fila",
   "short_name": "Pedido",
   "description": "Faça seu pedido pela fila e retire no balcão.",
   "start_url": "./index.html",
