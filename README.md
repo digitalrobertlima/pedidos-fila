@@ -2,6 +2,10 @@
 
 Sistema de autoatendimento para fila e gestão de pedidos — **White-Label**, 100% estático (GitHub Pages), sem backend e sem banco de dados pago. A comunicação em tempo real usa o serviço gratuito [ntfy.sh](https://ntfy.sh).
 
+![App do cliente com o cardápio, no computador, no tablet e no celular](docs/telas/cliente.webp)
+
+<sub>App do cliente em computador, tablet e celular. Dezembro de 2026, com o cardápio de demonstração.</sub>
+
 | Página | Uso |
 |---|---|
 | `index.html` | App do cliente (celular): nome → cardápio → carrinho → pagamento → **comanda digital** |
